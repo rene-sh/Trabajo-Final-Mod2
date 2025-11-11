@@ -1,0 +1,12 @@
+:host {
+  display: block;
+}
+
+.desc-col {
+  width: 25%;
+  /* porcentaje de la tabla */
+  min-width: 250px;
+  /* ancho mínimo */
+  word-wrap: break-word;
+  /* salto de línea automático */
+}

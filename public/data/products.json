@@ -1,0 +1,134 @@
+{
+  "products": [
+    {
+      "brand": "toyota",
+      "model": "Corolla Cross",
+      "year": 2024,
+      "price": 28200,
+      "imageUrl": "/img/logos/toyota.jpg",
+      "available": false,
+      "description": "SUV compacto con excelente consumo de combustible y tecnología híbrida.",
+      "id": "1"
+    },
+    {
+      "brand": "honda",
+      "model": "Civic Touring",
+      "year": 2024,
+      "price": 31700,
+      "imageUrl": "/img/logos/honda.png",
+      "available": true,
+      "description": "Sedán moderno, eficiente y cómodo con interior premium y asistencias de conducción.",
+      "id": "4"
+    },
+    {
+      "brand": "chevrolet",
+      "model": "Tracker Premier",
+      "year": 2023,
+      "price": 29000,
+      "imageUrl": "/img/logos/chevrolet.jpg",
+      "available": true,
+      "description": "SUV urbana con conectividad completa, buena seguridad y diseño atractivo.",
+      "id": "5"
+    },
+    {
+      "brand": "toyota",
+      "model": "Land Cruiser",
+      "year": 2022,
+      "price": 126000,
+      "imageUrl": "/img/logos/toyota.jpg",
+      "available": false,
+      "description": "Vehiculo japones de alta resistencia y confort, preparado para tareas cotidianas y viajes.",
+      "id": "7"
+    },
+    {
+      "brand": "ferrari",
+      "model": "F50",
+      "year": 1999,
+      "price": 200000,
+      "imageUrl": "/img/logos/ferrari.png",
+      "available": true,
+      "description": "Vehiculo italiano de alta gama y limitada produccion.",
+      "id": "8"
+    },
+    {
+      "brand": "volkswagen",
+      "model": "Bora",
+      "year": 2013,
+      "price": 24000,
+      "imageUrl": "/img/logos/volkswagen.jpg",
+      "available": false,
+      "description": "Vehiculo con tecnologia alemana pero producido en Mexico. motor de 2 litros bastante robusto.",
+      "id": "9"
+    },
+    {
+      "id": "1a89",
+      "brand": "ferrari",
+      "model": "F40",
+      "year": 1980,
+      "price": 1980,
+      "imageUrl": "img/logos/ferrari.png",
+      "available": false,
+      "description": "Vehiculo italiano de alta gama y limitada produccion."
+    },
+    {
+      "id": "2978",
+      "brand": "toyota",
+      "model": "Hilux",
+      "year": 2000,
+      "price": 26000,
+      "imageUrl": "/img/logos/toyota.jpg",
+      "available": false,
+      "description": "Vehiculo japones de alta resistencia y confort, preparado para tareas cotidianas y viajes."
+    },
+    {
+      "brand": "Tesla",
+      "model": "Model 3",
+      "year": 2025,
+      "price": 42000,
+      "imageUrl": "/img/logos/sinlogo.jpg",
+      "available": true,
+      "description": "Sedán eléctrico con gran autonomía, aceleración instantánea y conducción autónoma.",
+      "id": "8f94"
+    },
+    {
+      "id": "3bdc",
+      "brand": "Audi",
+      "model": "TT-RS",
+      "year": 2005,
+      "price": 65000,
+      "imageUrl": "/img/logos/audi.jpg",
+      "available": true,
+      "description": "Vehiculo deportivo coupe descapotable. alcanza los 100km en 6 segundos."
+    },
+    {
+      "id": "c4b3",
+      "brand": "Ford",
+      "model": "Bronco Sport",
+      "year": 2023,
+      "price": 36500,
+      "imageUrl": "/img/logos/ford.png",
+      "available": false,
+      "description": "SUV todoterreno con diseño clásico y tracción 4x4 ideal para aventuras en el campo."
+    },
+    {
+      "id": "33d9",
+      "brand": "Nissan",
+      "model": "March",
+      "year": 2016,
+      "price": 16500,
+      "imageUrl": "/img/logos/nissan.jpg",
+      "available": true,
+      "description": "Vehiculo japones pequeno pero de grandes prestaciones con un motor de 1600"
+    },
+    {
+      "id": "6abb",
+      "brand": "Volkswagen",
+      "model": "Jetta",
+      "year": 2016,
+      "price": 28400,
+      "imageUrl": "/img/logos/volkswagen.jpg",
+      "available": true,
+      "description": "Vehiculo con tecnologia alemana producido en Alemania, considerado de gama media alta por sus prestaciones."
+    }
+  ]
+}

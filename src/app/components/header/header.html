@@ -1,0 +1,13 @@
+<header>
+    <nav>
+        <a routerLink="/">Inicio</a>
+        <a routerLink="/nosotros">Nosotros</a>
+        <a routerLink="/productos">Productos</a>
+        <a routerLink="/contacto">Contacto</a>
+        <a routerLink="/usuarios">Usuarios</a>
+        <a routerLink="/login">Login</a>
+        <button class="btn btn-danger" (click)="authService.logout()">
+            Logout
+        </button>
+    </nav>
+</header>

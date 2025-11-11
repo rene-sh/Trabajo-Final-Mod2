@@ -1,0 +1,90 @@
+<div class="row text-center my-4">
+    <h1>Editar Usuario</h1>
+</div>
+
+<div class="container">
+    <div class="row justify-content-center">
+        <div class="col-md-8 col-lg-6">
+
+            <div *ngIf="isLoading" class="text-center my-5">
+                <div class="spinner-border" role="status">
+                    <span class="visually-hidden">Cargando...</span>
+                </div>
+            </div>
+
+            <div class="card" *ngIf="!isLoading">
+                <div class="card-body">
+                    <form [formGroup]="userForm" (ngSubmit)="onSubmit()">
+
+                        <div class="mb-3">
+                            <label for="firstname" class="form-label">Nombre</label>
+                            <input type="text" class="form-control" [class.is-invalid]="isFieldInvalid('firstname')"
+                                id="firstname" formControlName="firstname" placeholder="Ingrese el nombre">
+                            <div class="invalid-feedback" *ngIf="isFieldInvalid('firstname')">
+                                {{ getErrorMessage('firstname') }}
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <label for="lastname" class="form-label">Apellido</label>
+                            <input type="text" class="form-control" [class.is-invalid]="isFieldInvalid('lastname')"
+                                id="lastname" formControlName="lastname" placeholder="Ingrese el nombre completo">
+                            <div class="invalid-feedback" *ngIf="isFieldInvalid('lastname')">
+                                {{ getErrorMessage('lastname') }}
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="username" class="form-label">Username</label>
+                            <input type="text" class="form-control" [class.is-invalid]="isFieldInvalid('username')"
+                                id="username" formControlName="username" placeholder="Ingrese el username">
+                            <div class="invalid-feedback" *ngIf="isFieldInvalid('username')">
+                                {{ getErrorMessage('username') }}
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="password" class="form-label">Contraseña</label>
+                            <input type="password" class="form-control" [class.is-invalid]="isFieldInvalid('password')"
+                                id="password" formControlName="password" placeholder="Ingrese la contraseña">
+                            <div class="invalid-feedback" *ngIf="isFieldInvalid('password')">
+                                {{ getErrorMessage('password') }}
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="role" class="form-label">Role</label>
+                            <select class="form-select" [class.is-invalid]="isFieldInvalid('role')" id="role"
+                                formControlName="role">
+                                <option *ngFor="let role of roles" [value]="role">{{ role }}</option>
+                            </select>
+                            <div class="invalid-feedback" *ngIf="isFieldInvalid('role')">
+                                {{ getErrorMessage('role') }}
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="type" class="form-label">Type</label>
+                            <select class="form-select" [class.is-invalid]="isFieldInvalid('type')" id="type"
+                                formControlName="type">
+                                <option *ngFor="let type of types" [value]="type">{{ type }}</option>
+                            </select>
+                            <div class="invalid-feedback" *ngIf="isFieldInvalid('type')">
+                                {{ getErrorMessage('type') }}
+                            </div>
+                        </div>
+
+                        <div class="d-flex gap-2 justify-content-end">
+                            <button type="button" class="btn btn-secondary" (click)="onCancel()"
+                                [disabled]="isSubmitting">
+                                Cancelar
+                            </button>
+                            <button type="submit" class="btn btn-primary" [disabled]="isSubmitting">
+                                {{ isSubmitting ? 'Actualizando...' : 'Actualizar' }}
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

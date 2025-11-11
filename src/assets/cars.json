@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "brand": "Toyota",
+    "model": "Corolla Cross",
+    "year": 2024,
+    "price": 27500,
+    "available": true,
+    "imageUrl": "https://cdn.motor1.com/images/mgl/4oXrK/s1/toyota-corolla-cross-2024.jpg",
+    "description": "SUV compacto con excelente consumo de combustible y tecnología híbrida."
+  },
+  {
+    "id": 2,
+    "brand": "Tesla",
+    "model": "Model 3",
+    "year": 2025,
+    "price": 42000,
+    "available": true,
+    "imageUrl": "https://tesla-cdn.thron.com/delivery/public/image/tesla/0b7c4f5b-4f0c-4c33-8b89-1d44b15de874/bvlatuR/std/2880x1800/Model-3",
+    "description": "Sedán eléctrico con gran autonomía, aceleración instantánea y conducción autónoma."
+  },
+  {
+    "id": 3,
+    "brand": "Ford",
+    "model": "Bronco Sport",
+    "year": 2023,
+    "price": 36500,
+    "available": false,
+    "imageUrl": "https://www.ford.com/cmslibs/content/dam/brand_ford/en_us/brand/suvs/bronco-sport/2023/collections/dm/22_FRD_BRO_46000A_EXT_34Front_Rock_MtPass_FnL_tn.jpg",
+    "description": "SUV todoterreno con diseño clásico y tracción 4x4 ideal para aventuras."
+  },
+  {
+    "id": 4,
+    "brand": "Honda",
+    "model": "Civic Touring",
+    "year": 2024,
+    "price": 31500,
+    "available": true,
+    "imageUrl": "https://www.honda.com.pe/sites/default/files/2024-03/Honda%20Civic%20Touring%202024%20Frontal.png",
+    "description": "Sedán moderno, eficiente y cómodo con interior premium y asistencias de conducción."
+  },
+  {
+    "id": 5,
+    "brand": "Chevrolet",
+    "model": "Tracker Premier",
+    "year": 2023,
+    "price": 28000,
+    "available": true,
+    "imageUrl": "https://www.chevrolet.com.pe/content/dam/chevrolet/south-america/peru/espanol/index/crossovers-suvs/2023-tracker/colorizer/01-images/colorizer-tracker-azul-eclipse.jpg",
+    "description": "SUV urbana con conectividad completa, buena seguridad y diseño atractivo."
+  }
+]

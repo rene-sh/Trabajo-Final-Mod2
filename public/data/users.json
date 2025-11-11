@@ -1,0 +1,76 @@
+{
+  "users": [
+    {
+      "firstname": "John ",
+      "lastname": "Doe",
+      "username": "john.doe",
+      "password": "password123",
+      "role": "USER",
+      "type": "EXTERNAL",
+      "id": "1"
+    },
+    {
+      "firstname": "Jane",
+      "lastname": "Smith",
+      "username": "jane.smith",
+      "password": "password123",
+      "role": "USER",
+      "type": "INTERNAL",
+      "id": "2"
+    },
+    {
+      "id": "3",
+      "firstname": "Mike",
+      "lastname": "Johnson",
+      "username": "mike.johnson",
+      "password": "password123",
+      "role": "USER",
+      "type": "INTERNAL"
+    },
+    {
+      "id": "4",
+      "firstname": "Sarah",
+      "lastname": "Williams",
+      "username": "sarah.williams",
+      "password": "password123",
+      "role": "USER",
+      "type": "EXTERNAL"
+    },
+    {
+      "id": "5",
+      "firstname": "Robert",
+      "lastname": "Wilson",
+      "username": "robert.wilson",
+      "password": "password123",
+      "role": "ADMIN",
+      "type": "INTERNAL"
+    },
+    {
+      "id": "6",
+      "firstname": "Rene",
+      "lastname": "Salinas",
+      "username": "rene.salinas",
+      "password": "password123",
+      "role": "ADMIN",
+      "type": "INTERNAL"
+    },
+    {
+      "firstname": "Harnold",
+      "lastname": "Guachalla",
+      "username": "harnold.guachalla",
+      "password": "password123",
+      "role": "ADMIN",
+      "type": "EXTERNAL",
+      "id": "72bc"
+    },
+    {
+      "id": "9214",
+      "firstname": "Juan",
+      "lastname": "Perez",
+      "username": "juan.perez",
+      "password": "password123",
+      "role": "USER",
+      "type": "INTERNAL"
+    }
+  ]
+}

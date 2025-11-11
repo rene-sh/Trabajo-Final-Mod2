@@ -1,0 +1,70 @@
+<div class="row text-center my-4">
+    <h1>Lista de Productos traidos de archivo json</h1>
+</div>
+<div class="container my-3">
+    <div class="row">
+        <div class="col text-end">
+            <button class="btn btn-dark" (click)="onAddProduct()">
+                Agregar Producto
+            </button>
+        </div>
+    </div>
+</div>
+
+<div class="container">
+    <div class="row justify-content-center">
+        <div class="col-10">
+            <div class="row">
+                <div class="col">
+                    <table class="table">
+                        <thead>
+                            <tr>
+                                <th scope="col">#</th>
+                                <th scope="col">Marca</th>
+                                <th scope="col">Modelo</th>
+                                <th scope="col">Año</th>
+                                <th scope="col">Precio</th>
+                                <th scope="col">Imagen</th>
+                                <th scope="col">Disponibilidad</th>
+                                <th scope="col" class="desc-col">Descripcion</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @for (product of product$ | async; track product.id){
+                            <tr>
+                                <th scope="row">{{ product.id }}</th>
+                                <td>{{product.brand | titlecase}}</td>
+                                <td>{{product.model}}</td>
+                                <td>{{product.year}}</td>
+                                <td>{{product.price}}</td>
+                                <td>
+                                    <img *ngIf="product.imageUrl" [src]="product.imageUrl" alt="{{ product.model }}"
+                                        width="100">
+                                </td>
+                                <td>{{product.available ? 'Disponible' : 'No Disponible'}}</td>
+                                <td class="desc-col">{{product.description}}</td>
+                                <td class="d-flex gap-2">
+                                    <button class="btn btn-warning btn-sm" (click)="onEditProduct(product.id)"
+                                        [disabled]="isDeleting() === product.id">
+                                        Editar
+                                    </button>
+                                    <button class="btn btn-danger btn-sm" (click)="onDeleteProduct(product.id)"
+                                        [disabled]="isDeleting() === product.id">
+                                        {{ isDeleting() === product.id ? 'Eliminando...' : 'Elimnar'}}
+                                    </button>
+                                </td>
+                            </tr>
+                            } @empty {
+                            <tr>
+                                <td class="text-center">
+                                    No existen productos
+                                </td>
+                            </tr>
+                            }
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

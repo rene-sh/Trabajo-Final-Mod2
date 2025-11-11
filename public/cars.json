@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "brand": "Toyota",
+    "model": "Corolla Cross",
+    "year": 2024,
+    "price": 27500,
+    "available": true,
+    "imageUrl": "img/img1.jpg",
+    "description": "SUV compacto con excelente consumo de combustible y tecnología híbrida."
+  },
+  {
+    "id": 2,
+    "brand": "Tesla",
+    "model": "Model 3",
+    "year": 2025,
+    "price": 42000,
+    "available": true,
+    "imageUrl": "img/img2.jpg",
+    "description": "Sedán eléctrico con gran autonomía, aceleración instantánea y conducción autónoma."
+  },
+  {
+    "id": 3,
+    "brand": "Ford",
+    "model": "Bronco Sport",
+    "year": 2023,
+    "price": 36500,
+    "available": false,
+    "imageUrl": "img/img3.jpg",
+    "description": "SUV todoterreno con diseño clásico y tracción 4x4 ideal para aventuras."
+  },
+  {
+    "id": 4,
+    "brand": "Honda",
+    "model": "Civic Touring",
+    "year": 2024,
+    "price": 31500,
+    "available": true,
+    "imageUrl": "img/img4.jpg",
+    "description": "Sedán moderno, eficiente y cómodo con interior premium y asistencias de conducción."
+  },
+  {
+    "id": 5,
+    "brand": "Chevrolet",
+    "model": "Tracker Premier",
+    "year": 2023,
+    "price": 28000,
+    "available": true,
+    "imageUrl": "img/img5.jpg",
+    "description": "SUV urbana con conectividad completa, buena seguridad y diseño atractivo."
+  }
+]
